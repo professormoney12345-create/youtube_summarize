@@ -2,11 +2,6 @@
 
 An AI agent built in Python. Paste a YouTube link, and the agent fetches what is said in the video and writes a summary. You can then ask follow-up questions, and it remembers the conversation.
 
-**Live demo:** _add your Streamlit link here_
-
-![screenshot](screenshot.png)
-_Add a screenshot of your app here._
-
 ## How it works
 
 An agent has three parts:
